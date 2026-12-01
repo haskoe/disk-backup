@@ -1,0 +1,8 @@
+{
+  "name": "disk-backup",
+  "version": "1.0.0",
+  "description": "Spejl en mappe fra en master-disk til slave-diske automatisk, når de sættes i (rsync, udisks, systemd)",
+  "type": "module",
+  "bin": { "disk-backup": "./disk-backup.js" },
+  "engines": { "node": ">=20" }
+}
