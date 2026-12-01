@@ -67,3 +67,7 @@ Servicen bruger en fast sti til Node. Er Node installeret med en versionsmanager
 | `<slave>/.disk-backup/slettet/<tidspunkt>/` | filer, der er slettet eller overskrevet på slaven ved den kørsel. Slet gamle mapper, når pladsen skal bruges |
 
 `.disk-backup/` i masteren kopieres aldrig. Det gør `$RECYCLE.BIN`, `System Volume Information` og `.Trash-*` heller ikke.
+
+## Licens
+
+MIT – se [LICENSE](LICENSE).
